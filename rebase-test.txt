@@ -1,1 +1,2 @@
 Commit 1 for rebase test
+Commit 2 for rebase test
